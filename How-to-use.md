@@ -11,10 +11,10 @@ For Example you may use:
 
 ***
 
-`english:\
+english:\
   TELEPORTMESSAGE: '&cYou are being teleported.'\
 spanish:\
-  TELEPORTMESSAGE: '&cEstás siendo teletransportado.'`\
+  TELEPORTMESSAGE: '&cEstás siendo teletransportado.'\
 
 You can add as many languages as you want and use any name you want for them, just make sure they all match up.
 They are case-sensitive
