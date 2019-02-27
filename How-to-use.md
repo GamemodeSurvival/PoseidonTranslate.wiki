@@ -13,6 +13,7 @@ For Example you may use:
 
 `english:
   TELEPORTMESSAGE: '&cYou are being teleported.'`
+
 `spanish:
   TELEPORTMESSAGE: '&cEstás siendo teletransportado.'`
 
