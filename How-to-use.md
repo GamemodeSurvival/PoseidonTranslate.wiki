@@ -19,6 +19,9 @@ Change the line to look like this:
 
 message: '[translate]MESSAGE_PLACEHOLDER[/translate]'
 So for our example ours will look like:
+
+***
+
 teleporting: '[translate]TELEPORTMESSAGE[/translate]'
 ***
 
