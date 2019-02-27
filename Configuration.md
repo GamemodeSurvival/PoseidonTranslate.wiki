@@ -1,3 +1,4 @@
+# Configuration
 The configuration on this plugin is very simple
 
 There is an option called `default` which sets the players default language on join.
