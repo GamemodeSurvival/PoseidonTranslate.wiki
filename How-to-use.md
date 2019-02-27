@@ -1,3 +1,4 @@
+# Setup
 In your messages.yml folder you would use this format:
 ```
 language:
