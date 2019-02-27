@@ -1,3 +1,4 @@
+# Installation
 Here is how you can install this plugin:
 
 1. Download the plugin off our spigot page
