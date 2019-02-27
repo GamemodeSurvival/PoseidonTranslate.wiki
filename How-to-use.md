@@ -2,8 +2,8 @@ In your messages.yml folder you would use this format:
 
 ***
 
-`language:
-  MESSAGE_PLACEHOLDER: 'New Message'`
+language:\
+  MESSAGE_PLACEHOLDER: 'New Message'
 
 ***
 
